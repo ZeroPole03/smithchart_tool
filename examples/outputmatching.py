@@ -19,8 +19,8 @@ plt.rcParams.update({
 
 # window color setup
 
-plt.rcParams['figure.facecolor'] = '#b3b3b3ff'
-plt.rcParams['axes.facecolor'] = '#f4f4f4ff'
+# plt.rcParams['figure.facecolor'] = '#b3b3b3ff'
+# plt.rcParams['axes.facecolor'] = '#f4f4f4ff'
 
 plt.figure(figsize = (8, 8));
 
